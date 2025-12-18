@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .btn{
+            background-color: violet;
+            
+            font-weight: bolder;
+            font-size:30px;
+            padding: 10px 20px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+
+        }
+        .btn:hover{
+            background-color: blue;
+            transform:scale(1.05);
+            
+
+        }
+        .btn:focus{
+            background-color: rgb(181, 215, 55);
+            border: 2px solid black;
+            cursor: pointer;
+            transform: scale(1.2);
+        }
+
+        .btn:active{
+            background-color: blueviolet;
+            color: wheat;
+            transform: scale(0.5);
+
+        }
+    
+    </style>
+</head>
+<body>
+    <h1>intrective buttons</h1>
+    <button class="btn">click me</button>
+</body>
+</html>
